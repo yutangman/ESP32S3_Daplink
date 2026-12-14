@@ -1,0 +1,36 @@
+{
+    "schemaVersion":  2,
+    "host":  {
+                 "version":  "1.0.0",
+                 "releaseTag":  "daplink-studio-v1.0.0",
+                 "publishedAt":  "2026-12-14T03:53:51Z",
+                 "protocolVersion":  2,
+                 "releaseNotes":  "- 新增 GitHub 同仓双 OTA（上位机选择性更新 + ESP32-S3 一键固件更新）\n- 集成零依赖独立更新器与安全回滚机制",
+                 "asset":  {
+                               "fileName":  "DAPLinkStudio-v1.0.0-win64-x64.zip",
+                               "url":  "https://github.com/yutangman/ESP32S3_Daplink/releases/download/daplink-studio-v1.0.0/DAPLinkStudio-v1.0.0-win64-x64.zip",
+                               "size":  42227929,
+                               "sha256":  "daf7312eaf05f26a1cd25f86d4325bc13654b740879e4081cb0a9054d84f61a3"
+                           }
+             },
+    "firmware":  {
+                     "version":  "1.0.0",
+                     "releaseTag":  "daplink-firmware-esp32s3-v1.0.0",
+                     "publishedAt":  "2026-12-14T03:53:52Z",
+                     "chip":  "esp32s3",
+                     "fwId":  "0xB9A48260",
+                     "protocolVersion":  2,
+                     "minHostVersion":  "1.0.0",
+                     "releaseNotes":  "- 新增 0xC8 一键自动跳转 ROM 下载模式指令\n- 支持上位机原生 USB 免按键全自动更新（保留 NVS 配置与离线 U 盘）",
+                     "appAsset":  {
+                                      "fileName":  "DAPLink-ESP32S3-Firmware-v1.0.0-app.bin",
+                                      "url":  "https://github.com/yutangman/ESP32S3_Daplink/releases/download/daplink-firmware-esp32s3-v1.0.0/DAPLink-ESP32S3-Firmware-v1.0.0-app.bin",
+                                      "flashOffset":  "0x10000",
+                                      "size":  857888,
+                                      "sha256":  "2780efff00df390a20445dde39a950c99ee204d322547ddc49e476baeca6778f"
+                                  },
+                     "knownFwIds":  {
+                                        "0xB9A48260":  "1.0.0"
+                                    }
+                 }
+}
