@@ -14,23 +14,31 @@
                            }
              },
     "firmware":  {
-                     "version":  "1.0.0",
-                     "releaseTag":  "daplink-firmware-esp32s3-v1.0.0",
-                     "publishedAt":  "2026-12-14T03:53:52Z",
+                     "version":  "1.0.1",
+                     "releaseTag":  "daplink-firmware-esp32s3-v1.0.1",
+                     "publishedAt":  "2026-12-20T10:59:22Z",
                      "chip":  "esp32s3",
-                     "fwId":  "0xB9A48260",
+                     "fwId":  "0x2736BC59",
                      "protocolVersion":  2,
                      "minHostVersion":  "1.0.0",
-                     "releaseNotes":  "- 新增 0xC8 一键自动跳转 ROM 下载模式指令\n- 支持上位机原生 USB 免按键全自动更新（保留 NVS 配置与离线 U 盘）",
+                     "releaseNotes":  "- 优化 SWD 高速建链稳定性：SWJ 唤醒序列限速至 \u003c= 2 MHz，防止长杜邦线高速建链失败\n- 调整 SWCLK/SWDIO 驱动能力为低驱阻尼，抑制高速目标板信号反射振铃\n- 修复 SPI 时钟分频边界与初始化顺序，并补充 SWD 异常诊断日志",
                      "appAsset":  {
-                                      "fileName":  "DAPLink-ESP32S3-Firmware-v1.0.0-app.bin",
-                                      "url":  "https://github.com/yutangman/ESP32S3_Daplink/releases/download/daplink-firmware-esp32s3-v1.0.0/DAPLink-ESP32S3-Firmware-v1.0.0-app.bin",
+                                      "fileName":  "DAPLink-ESP32S3-Firmware-v1.0.1-app.bin",
+                                      "url":  "https://github.com/yutangman/ESP32S3_Daplink/releases/download/daplink-firmware-esp32s3-v1.0.1/DAPLink-ESP32S3-Firmware-v1.0.1-app.bin",
                                       "flashOffset":  "0x10000",
                                       "size":  857888,
-                                      "sha256":  "2780efff00df390a20445dde39a950c99ee204d322547ddc49e476baeca6778f"
+                                      "sha256":  "ddc93abb77c31be26876c24dbecdbb5d9bababeee038eb548858d593951f2f4d"
                                   },
                      "knownFwIds":  {
-                                        "0xB9A48260":  "1.0.0"
-                                    }
+                                        "0xB9A48260":  "1.0.0",
+                                        "0x2736BC59":  "1.0.1"
+                                    },
+                     "mergedAsset":  {
+                                         "fileName":  "DAPLink-ESP32S3-Firmware-v1.0.1-full-4MB.bin",
+                                         "url":  "https://github.com/yutangman/ESP32S3_Daplink/releases/download/daplink-firmware-esp32s3-v1.0.1/DAPLink-ESP32S3-Firmware-v1.0.1-full-4MB.bin",
+                                         "flashOffset":  "0x0",
+                                         "size":  923424,
+                                         "sha256":  "86dd72fb880ae2376b9b68ca27bcd08c668b95290b32450cd67b716b4fef75d7"
+                                     }
                  }
 }
